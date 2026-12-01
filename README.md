@@ -10,6 +10,7 @@ the module folders, so the app and the command line give identical results.
 
 | Module | Folder | Topic |
 |---|---|---|
+| 2 | [`module2/`](module2/) | Camera calibration, perspective dimension measurement, validation, two-camera epipolar theory |
 | 3 | [`module3/`](module3/) | Box and Gaussian blur by direct convolution and by FFT |
 | 4 | [`module4/`](module4/) | Human boundaries in RGB and thermal images; Fourier-domain edges and segmentation |
 | 6 | [`module6/`](module6/) | Optical flow, Lucas-Kanade tracking, structure from motion of a planar object |
