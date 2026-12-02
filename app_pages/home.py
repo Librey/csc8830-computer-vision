@@ -5,6 +5,10 @@ st.write("Assignment demos by **Liberty Ikpeogu**. Every page runs the same Pyth
          "code that lives in the GitHub repository, so what you see here is what "
          "the scripts produce.")
 
+st.subheader("Module 2: camera calibration and measurement")
+st.page_link("app_pages/m2_calibration.py", label="Calibration, perspective measurement, and 20-trial validation", icon="📏")
+st.caption("Checkerboard calibration, two-click measurement, and the validation error, with its caveats.")
+
 st.subheader("Module 3: blur in space and in frequency")
 st.page_link("app_pages/m3_blur.py", label="Box and Gaussian blur, computed by direct convolution and by FFT",
              icon="🌫️")

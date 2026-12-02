@@ -19,6 +19,9 @@ pages = {
     "Course": [
         st.Page("app_pages/home.py", title="Home", icon="🏠", default=True),
     ],
+    "Module 2": [
+        st.Page("app_pages/m2_calibration.py", title="Camera calibration and measurement", icon="📏"),
+    ],
     "Module 3": [
         st.Page("app_pages/m3_blur.py", title="Blur: spatial vs Fourier", icon="🌫️"),
     ],
