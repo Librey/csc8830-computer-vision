@@ -176,7 +176,8 @@ def calibrate_camera(images_dir, pattern_cols, pattern_rows, square_size_mm,
         # that OpenCV-version-specific incompatibility entirely.
         detected = np.asarray(imgpoints[i], dtype=np.float64).reshape(-1, 2)
         projected = np.asarray(imgpoints_proj, dtype=np.float64).reshape(-1, 2)
-        error = float(np.linalg.norm(detected - projected)) / len(projected)
+        # RMS error per corner: residual norm divided by sqrt(N), not N.
+        error = float(np.linalg.norm(detected - projected)) / np.sqrt(len(projected))
         per_image_errors.append(error)
 
     mean_error = float(np.mean(per_image_errors))
